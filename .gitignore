@@ -32,3 +32,8 @@ sync_aiven_database.py
 
 # Uploads & Temporary files
 uploads/
+
+# Internal Documentation (keep local only)
+PROJECT_DOCUMENTATION.md
+tomtatchucnang.md
+
